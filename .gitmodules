@@ -1,0 +1,6 @@
+[submodule "imgui"]
+	path = imgui
+	url = https://github.com/ocornut/imgui.git
+[submodule "implot3d"]
+	path = implot3d
+	url = https://github.com/brenocq/implot3d.git
